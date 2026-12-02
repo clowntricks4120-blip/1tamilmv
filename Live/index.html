@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1TamilMV — Watch Movies &amp; TV Shows Free HD</title>
+<meta name="theme-color" content="#0a0a0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ═══ SPLASH SCREEN ═══ -->
+<div id="splash">
+  <canvas id="splash-canvas"></canvas>
+  <div id="splash-glow"></div>
+  <div id="splash-logo">🎬 <span>1Tamil<strong>MV</strong></span></div>
+  <div id="splash-title">Hello</div>
+  <div id="splash-line"></div>
+  <p id="splash-sub">Your Cinema. Your Way.</p>
+  <div id="splash-bar"><div id="splash-progress"></div></div>
+</div>
+
+<!-- ═══ HEADER ═══ -->
+<header id="hdr">
+  <div class="hdr-inner">
+    <div class="logo" onclick="goHome()">🎬 1Tamil<strong>MV</strong></div>
+
+    <div class="search-wrap">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" class="s-ico"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="s-input" type="text" placeholder="Search movies &amp; TV shows…" autocomplete="off" oninput="handleSearch(this.value)">
+      <button id="s-clear" onclick="clearSearch()">✕</button>
+    </div>
+
+    <div class="hdr-tabs">
+      <button class="tab active" data-tab="movie" onclick="setTab('movie',this)">Movies</button>
+      <button class="tab" data-tab="tv" onclick="setTab('tv',this)">TV Shows</button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ AD TOP ═══ -->
+<div class="ad-row"><small>Advertisement</small><div id="ad-top"></div></div>
+
+<!-- ═══ QUICK SERVER BAR ═══ -->
+<div id="quick-bar"></div>
+
+<!-- ═══ HOME ═══ -->
+<div id="home-sec">
+
+  <!-- HERO CAROUSEL -->
+  <div id="hero">
+    <div id="hero-slides"></div>
+    <div id="hero-overlay"></div>
+    <div id="hero-info">
+      <div id="hero-badges"></div>
+      <h1 id="hero-title"></h1>
+      <p id="hero-overview"></p>
+      <div id="hero-meta"></div>
+      <button id="hero-play" onclick="heroPlay()">▶ Watch Now</button>
+    </div>
+    <div id="hero-dots"></div>
+    <button id="hero-prev" onclick="heroSlide(-1)">‹</button>
+    <button id="hero-next" onclick="heroSlide(1)">›</button>
+  </div>
+
+  <!-- NATIVE AD -->
+  <div class="ad-row"><small>Advertisement</small><div id="ad-native"></div></div>
+
+  <!-- SECTIONS -->
+  <div id="sections"></div>
+
+</div><!-- /home-sec -->
+
+<!-- ═══ SEARCH RESULTS ═══ -->
+<div id="search-sec" style="display:none">
+  <div class="section">
+    <div class="sec-hdr"><h2 id="search-title">Results</h2></div>
+    <div class="grid" id="search-results"></div>
+  </div>
+</div>
+
+<!-- ═══ PLAYER MODAL ═══ -->
+<div id="modal">
+  <div id="modal-bg" onclick="closePlayer()"></div>
+  <div id="modal-box">
+    <button id="modal-close" onclick="closePlayer()">✕</button>
+    <div id="iframe-wrap">
+      <div id="iframe-loader"><div class="spinner"></div><span>Loading…</span></div>
+      <iframe id="player-iframe" allowfullscreen allow="autoplay;fullscreen;encrypted-media;picture-in-picture" referrerpolicy="no-referrer" frameborder="0" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation"></iframe>
+    </div>
+    <div id="modal-body">
+      <div id="modal-info-row">
+        <img id="m-poster" src="" alt="">
+        <div id="m-details">
+          <div id="m-title"></div>
+          <div id="m-chips"></div>
+          <div id="m-overview"></div>
+        </div>
+      </div>
+      <div id="srv-label">Switch server if playback fails:</div>
+      <div id="srv-scroll"></div>
+      <div class="ad-row" style="margin-top:12px"><small>Advertisement</small><div id="ad-modal"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TOAST ═══ -->
+<div id="toast"></div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-logo">🎬 1TamilMV</div>
+  <p>This site does not host any media. All content is provided by third-party streaming services.</p>
+  <div class="footer-links">
+    <a href="#" onclick="goHome()">Home</a>
+    <a href="#">DMCA</a>
+    <a href="#">Privacy</a>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

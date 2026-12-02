@@ -1,0 +1,966 @@
+{
+  "watch_servers": [
+    {
+      "id": 106,
+      "name": "⚡ Vidly",
+      "url_movie": "https://vidly.pro/movie/{id}?autoplay=1&color=FB4C0B",
+      "url_tv": "https://vidly.pro/tv/{id}/{s}/{e}?autoplay=1&color=FB4C0B",
+      "is_primary": true
+    },
+    {
+      "id": 100,
+      "name": "🌊 VidRift",
+      "url_movie": "api/embed/vidrift.php?type=movie&id={id}",
+      "url_tv": "api/embed/vidrift.php?type=tv&id={id}&s={s}&e={e}",
+      "is_primary": false
+    },
+    {
+      "id": 107,
+      "name": "🍿 Bingr",
+      "url_movie": "https://bingr.one/watch/movie/{id}",
+      "url_tv": "https://bingr.one/watch/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 99,
+      "name": "⚡ VidSync",
+      "url_movie": "https://vidsync.pro/embed/movie/{id}?autoplay=true",
+      "url_tv": "https://vidsync.pro/embed/tv/{id}/{s}/{e}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 101,
+      "name": "🌊 EmbedWave",
+      "url_movie": "https://embedwave.cc/embed/movie/{id}?autoplay=1&nobrand=1",
+      "url_tv": "https://embedwave.cc/embed/tv/{id}/{s}/{e}?autoplay=1&nobrand=1",
+      "is_primary": false
+    },
+    {
+      "id": 102,
+      "name": "⚡ VidBolt",
+      "url_movie": "https://vidbolt.xyz/movie/{id}?autoPlay=true",
+      "url_tv": "https://vidbolt.xyz/tv/{id}/{s}/{e}?autoPlay=true",
+      "is_primary": false
+    },
+    {
+      "id": 103,
+      "name": "✨ Stellar",
+      "url_movie": "https://stellar.rip/en/watch/embed/movie/{id}?autoplay=true",
+      "url_tv": "https://stellar.rip/en/watch/embed/tv/{id}-{s}-{e}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 10,
+      "name": "🎬 VidCore",
+      "url_movie": "https://vidcore.org/embed/movie/{id}?autoPlay=true",
+      "url_tv": "https://vidcore.org/embed/tv/{id}/{s}/{e}?autoPlay=true",
+      "is_primary": false
+    },
+    {
+      "id": 104,
+      "name": "🕸️ YapGrid",
+      "url_movie": "https://yapgrid.com/embed/movie/{id}",
+      "url_tv": "https://yapgrid.com/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 58,
+      "name": "🍿 Cinezo",
+      "url_movie": "https://player.cinezo.live/embed/movie/{id}?autoplay=true",
+      "url_tv": "https://player.cinezo.live/embed/tv/{id}/{s}/{e}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 74,
+      "name": "⚡ Vidy",
+      "url_movie": "https://www.vidy.st/movie/{id}?color=DC2626&autoplay=true",
+      "url_tv": "https://www.vidy.st/tv/{id}/{s}/{e}?color=DC2626&nextEpisode=true&episodeSelector=true&autoplayNextEpisode=true&autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 27,
+      "name": "✈️ AirFlix",
+      "url_movie": "https://airflix1.com/embed/movie/{id}?autoplay=true",
+      "url_tv": "https://airflix1.com/embed/tv/{id}/{s}/{e}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 105,
+      "name": "⚡ Vidy Mirror",
+      "url_movie": "https://vidy.st/movie/{id}?autoplay=true",
+      "url_tv": "https://vidy.st/tv/{id}/{s}/{e}?nextEpisode=true&episodeSelector=true&autoplayNextEpisode=true",
+      "is_primary": false
+    },
+    {
+      "id": 75,
+      "name": "🌟 Nontongo",
+      "url_movie": "https://nontongo.app/embed/movie/{id}",
+      "url_tv": "https://nontongo.app/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 34,
+      "name": "💖 VidLove",
+      "url_movie": "https://player.vidlove.cc/embed/movie/{id}?autoplay=true",
+      "url_tv": "https://player.vidlove.cc/embed/tv/{id}/{s}/{e}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 12,
+      "name": "🌍 ScreenScape",
+      "url_movie": "https://screenscape.me/embed?tmdb={id}&type=movie&lan=eng",
+      "url_tv": "https://screenscape.me/embed?tmdb={id}&type=tv&s={s}&e={e}&lan=eng",
+      "is_primary": false
+    },
+    {
+      "id": 24,
+      "name": "🔥 VidSrc SBS v2",
+      "url_movie": "https://vidsrc.sbs/v2/embed/movie/{id}?autoPlay=true",
+      "url_tv": "https://vidsrc.sbs/v2/embed/tv/{id}/{s}/{e}?autoPlay=true",
+      "is_primary": false
+    },
+    {
+      "id": 29,
+      "name": "💎 EmbedMaster VIP",
+      "url_movie": "https://embedmaster.link/rsl8jctyl4yu80k9/movie/{id}",
+      "url_tv": "https://embedmaster.link/rsl8jctyl4yu80k9/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 23,
+      "name": "🍑 Peachify",
+      "url_movie": "https://peachify.pro/embed/movie/{id}",
+      "url_tv": "https://peachify.pro/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 1,
+      "name": "📺 VidZee",
+      "url_movie": "https://player.vidzee.wtf/embed/movie/{id}?autoplay=1",
+      "url_tv": "https://player.vidzee.wtf/embed/tv/{id}/{s}/{e}?autoplay=1",
+      "is_primary": false
+    },
+    {
+      "id": 30,
+      "name": "🎸 VidRock",
+      "url_movie": "https://vidrock.net/movie/{id}?autoplay=true",
+      "url_tv": "https://vidrock.ru/embed/tv/{id}/{s}/{e}?autoplay=true&nextbutton=true&episodeselector=true",
+      "is_primary": false
+    },
+    {
+      "id": 6,
+      "name": "🎬 VIDEASY",
+      "url_movie": "https://player.videasy.to/movie/{id}?autoPlay=true",
+      "url_tv": "https://player.videasy.to/tv/{id}/{s}/{e}?autoPlay=true&nextEpisode=true&episodeSelector=true",
+      "is_primary": false
+    },
+    {
+      "id": 76,
+      "name": "🇮🇳 ModiPlay",
+      "url_movie": "https://rozgarlelo.modiplay.xyz/embed/tmdb/movie?id={id}",
+      "url_tv": "https://rozgarlelo.modiplay.xyz/embed/tmdb/tv?id={id}&s={s}&e={e}",
+      "is_primary": false
+    },
+    {
+      "id": 77,
+      "name": "🚀 Nxsha",
+      "url_movie": "https://nxsha.space/embed/movie/{id}?color=netflix&autoPlay=true",
+      "url_tv": "https://nxsha.space/embed/tv/{id}/{s}/{e}?color=netflix&autoPlay=true",
+      "is_primary": false
+    },
+    {
+      "id": 78,
+      "name": "🔗 VidLink Pro",
+      "url_movie": "https://vidlink.pro/movie/{tmdbId}?autoplay=true",
+      "url_tv": "https://vidlink.pro/tv/{tmdbId}/{season}/{episode}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 79,
+      "name": "🪹 VidNest",
+      "url_movie": "https://vidnest.fun/movie/{tmdbId}?autoplay=true",
+      "url_tv": "https://vidnest.fun/tv/{tmdbId}/{season}/{episode}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 80,
+      "name": "⚡ VsEmbed",
+      "url_movie": "https://vsembed.ru/movie/{tmdbId}?autoplay=true",
+      "url_tv": "https://vsembed.ru/tv/{tmdbId}/{season}/{episode}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 108,
+      "name": "🌙 Moonflix (Multi-Audio)",
+      "provider_id": "moonflix",
+      "badge": "Multi-Audio HLS",
+      "languages": [
+        "Hindi",
+        "English",
+        "Multi-Audio",
+        "Tamil",
+        "Telugu",
+        "Spanish",
+        "French"
+      ],
+      "url_movie": "https://player.moonflix.website/movie/{id}",
+      "url_tv": "https://player.moonflix.website/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 109,
+      "name": "🌐 Vidout (Multi-Audio Dubbed)",
+      "provider_id": "vidout",
+      "badge": "Multi-Audio",
+      "languages": [
+        "Hindi",
+        "English",
+        "Multi-Audio",
+        "Tamil",
+        "Telugu",
+        "Urdu",
+        "Bengali",
+        "Spanish"
+      ],
+      "url_movie": "https://vidout.pages.dev/movie/{id}",
+      "url_tv": "https://vidout.pages.dev/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 110,
+      "name": "🎬 CineSrc 4K (Ad-Free)",
+      "badge": "4K HDR",
+      "languages": [
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://cinesrc.st/embed/movie/{id}?color=%23fb4c0b&muted=false",
+      "url_tv": "https://cinesrc.st/embed/tv/{id}?s={s}&e={e}&color=%23fb4c0b&muted=false",
+      "is_primary": false
+    },
+    {
+      "id": 111,
+      "name": "📺 NexStream (CodeSpecters)",
+      "badge": "Fast HD",
+      "languages": [
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://api.codespecters.com/embed/movie/{id}",
+      "url_tv": "https://api.codespecters.com/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 112,
+      "name": "⚡ FrameX TV",
+      "badge": "Multi-Server",
+      "languages": [
+        "Hindi",
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://framextv.cc/embed/movie/{id}",
+      "url_tv": "https://framextv.cc/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 113,
+      "name": "🛡️ 0VidAds (Zero Ads)",
+      "badge": "Ad-Free",
+      "languages": [
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://0vidads.top/embed/movie/{id}",
+      "url_tv": "https://0vidads.top/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 114,
+      "name": "🍿 VidStuck Ultra",
+      "badge": "1080p Ultra",
+      "languages": [
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://vidstuck.cc/embed/movie/{id}",
+      "url_tv": "https://vidstuck.cc/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 115,
+      "name": "⚡ FlaxMovies (Direct Player)",
+      "provider_id": "flaxmovies",
+      "badge": "Direct MP4",
+      "languages": [
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://flaxmovies.xyz/?id={id}&type=movie",
+      "url_tv": "https://flaxmovies.xyz/?id={id}&type=tv&season={s}&episode={e}",
+      "is_primary": false
+    },
+    {
+      "id": 81,
+      "name": "🎬 VidSrc MOV",
+      "url_movie": "https://vidsrc.mov/movie/{tmdbId}?autoplay=true",
+      "url_tv": "https://vidsrc.mov/tv/{tmdbId}/{season}/{episode}?autoplay=true",
+      "is_primary": false
+    },
+    {
+      "id": 14,
+      "name": "🔀 2Embed",
+      "url_movie": "https://www.2embed.cc/embed/{id}",
+      "url_tv": "https://www.2embed.cc/embedtv/{id}&s={s}&e={e}",
+      "is_primary": false
+    },
+    {
+      "id": 28,
+      "name": "🎟️ XPass",
+      "url_movie": "https://play.xpass.top/e/movie/{id}",
+      "url_tv": "https://play.xpass.top/e/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 73,
+      "name": "🎭 AnyEmbed",
+      "url_movie": "https://anyembed.xyz/embed/tmdb-movie-{id}?theme=red&logo=false",
+      "url_tv": "https://anyembed.xyz/embed/tmdb-tv-{id}-{s}-{e}?theme=red&logo=false",
+      "is_primary": false
+    },
+    {
+      "id": 4,
+      "name": "💛 Vidzee V2",
+      "url_movie": "https://player.vidzee.wtf/v2/embed/movie/{id}?autoplay=1",
+      "url_tv": "https://player.vidzee.wtf/v2/embed/tv/{id}/{s}/{e}?autoplay=1",
+      "is_primary": false
+    },
+    {
+      "id": 5,
+      "name": "🌐 VA Player",
+      "url_movie": "https://vaplayer.ru/embed/movie/{id}?primaryColor=%2338bdf8&autoplay=1",
+      "url_tv": "https://vaplayer.ru/embed/tv/{id}/{s}/{e}?primaryColor=%2338bdf8&autoplay=1",
+      "is_primary": false
+    },
+    {
+      "id": 7,
+      "name": "🚀 VidFast",
+      "url_movie": "https://vidfast.pro/movie/{id}?autoPlay=true",
+      "url_tv": "https://vidfast.pro/tv/{id}/{s}/{e}?autoPlay=true",
+      "is_primary": false
+    },
+    {
+      "id": 2,
+      "name": "👑 VidKing",
+      "url_movie": "https://www.vidking.net/embed/movie/{id}?color=38bdf8&autoPlay=true",
+      "url_tv": "https://www.vidking.net/embed/tv/{id}/{s}/{e}?color=38bdf8&autoPlay=true&nextEpisode=true&episodeSelector=true",
+      "is_primary": false
+    },
+    {
+      "id": 9,
+      "name": "⭐ PrimeSrc",
+      "url_movie": "https://primesrc.me/embed/movie?tmdb={id}",
+      "url_tv": "https://primesrc.me/embed/tv?tmdb={id}&season={s}&episode={e}",
+      "is_primary": false
+    },
+    {
+      "id": 11,
+      "name": "🎞️ Filmu.in",
+      "url_movie": "https://embed.filmu.in/movie/{id}",
+      "url_tv": "https://embed.filmu.in/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 20,
+      "name": "🎥 Azzi Play",
+      "url_movie": "https://vidsrc.pm/embed/movie/{id}",
+      "url_tv": "https://vidsrc.pm/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 13,
+      "name": "🔑 EmbedMaster",
+      "url_movie": "https://embedmaster.link/movie/{id}",
+      "url_tv": "https://embedmaster.link/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 15,
+      "name": "🚗 AutoEmbed",
+      "url_movie": "https://autoembed.co/movie/tmdb/{id}",
+      "url_tv": "https://autoembed.co/tv/tmdb/{id}-{s}-{e}",
+      "is_primary": false
+    },
+    {
+      "id": 22,
+      "name": "🎪 MultiEmbed",
+      "url_movie": "https://multiembed.mov/?video_id={id}&tmdb=1",
+      "url_tv": "https://multiembed.mov/?video_id={id}&tmdb=1&s={s}&e={e}",
+      "is_primary": false
+    },
+    {
+      "id": 25,
+      "name": "🎬 VidSrc SBS",
+      "url_movie": "https://vidsrc.sbs/embed/movie/{id}",
+      "url_tv": "https://vidsrc.sbs/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 26,
+      "name": "👑 LordFlix",
+      "url_movie": "https://lordflix.su/watch/movie/{id}",
+      "url_tv": "https://lordflix.su/watch/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 31,
+      "name": "🇫🇷 FrEmbed",
+      "url_movie": "https://frembed.bond/api/film.php?id={id}",
+      "url_tv": "https://frembed.bond/api/serie.php?id={id}&sa={s}&epi={e}",
+      "is_primary": false
+    },
+    {
+      "id": 35,
+      "name": "🎬 Moviepire",
+      "url_movie": "https://video.moviepire.co/embed/movie/{id}",
+      "url_tv": "https://video.moviepire.co/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 36,
+      "name": "📺 Varu",
+      "url_movie": "https://vaplayer.ru/embed/movie/{id}",
+      "url_tv": "https://vaplayer.ru/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 37,
+      "name": "📺 Zxcstream",
+      "url_movie": "https://zxcstream.xyz/player/movie/{id}",
+      "url_tv": "https://zxcstream.xyz/player/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 38,
+      "name": "📺 Nhdapi",
+      "url_movie": "https://nhdapi.com/movie/{id}",
+      "url_tv": "https://nhdapi.com/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 39,
+      "name": "📺 Cinesrc",
+      "url_movie": "https://cinesrc.st/embed/movie/{id}",
+      "url_tv": "https://cinesrc.st/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 40,
+      "name": "📺 Vidlux",
+      "url_movie": "https://vidlux.site/embed/movie/{id}",
+      "url_tv": "https://vidlux.site/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 41,
+      "name": "📺 Vidsrc",
+      "url_movie": "https://vidsrc.cc/v3/embed/movie/{id}",
+      "url_tv": "https://vidsrc.cc/v3/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 42,
+      "name": "📺 Vidup",
+      "url_movie": "https://vidup.to/movie/{id}",
+      "url_tv": "https://vidup.to/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 43,
+      "name": "📺 Vixsrc",
+      "url_movie": "https://vixsrc.to/movie/{id}",
+      "url_tv": "https://vixsrc.to/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 44,
+      "name": "📺 Vidrock",
+      "url_movie": "https://vidrock.ru/movie/{id}",
+      "url_tv": "https://vidrock.ru/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 45,
+      "name": "📺 Vidify",
+      "url_movie": "https://player.vidify.top/embed/movie/{id}",
+      "url_tv": "https://player.vidify.top/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 46,
+      "name": "📺 Vidrush",
+      "url_movie": "https://player.vidrush.net/embed/{id}",
+      "url_tv": "https://player.vidrush.net/embed/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 47,
+      "name": "📺 Mapple",
+      "url_movie": "https://mapple.uk/watch/movie/{id}",
+      "url_tv": "https://mapple.uk/watch/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 48,
+      "name": "📺 Rivestream",
+      "url_movie": "https://rivestream.ru/embed?type=movie&id={id}",
+      "url_tv": "https://rivestream.ru/embed?type=tv&id={id}&season={s}&episode={e}&autoplay=true&sendMetadata=true",
+      "is_primary": false
+    },
+    {
+      "id": 49,
+      "name": "📺 Vidflix",
+      "url_movie": "https://vidflix.club/movie/{id}",
+      "url_tv": "https://vidflix.club/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 50,
+      "name": "⚡ Viduki 1 (Multi Server)",
+      "url_movie": "https://www.viduki.net/1/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/1/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 51,
+      "name": "🌐 Viduki 2 (Multi Language)",
+      "url_movie": "https://www.viduki.net/2/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/2/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 52,
+      "name": "📺 Primesrc",
+      "url_movie": "https://primesrc.me/embed/movie?tmdb={id}&fallback=true&server_order=PrimeVid,Voe,Dood",
+      "url_tv": "https://primesrc.me/embed/tv?tmdb={id}&season={s}&episode={e}&third_party_fallback=true&server_order=PrimeVid,Voe,Dood",
+      "is_primary": false
+    },
+    {
+      "id": 53,
+      "name": "📺 Vidplus",
+      "url_movie": "https://player.vidplus.to/embed/movie/{id}",
+      "url_tv": "https://player.vidplus.to/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 54,
+      "name": "📺 Superflixapi",
+      "url_movie": "https://superflixapi.buzz/filme/{id}",
+      "url_tv": "https://superflixapi.buzz/serie/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 55,
+      "name": "📺 Modocine",
+      "url_movie": "https://play.modocine.com/play.php/embed/movie/{id}",
+      "url_tv": "https://play.modocine.com/play.php/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 56,
+      "name": "📺 Vsrc",
+      "url_movie": "https://vsrc.su/embed/movie/{id}",
+      "url_tv": "https://vsrc.su/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 57,
+      "name": "📺 123embed",
+      "url_movie": "https://play2.123embed.net/movie/{id}",
+      "url_tv": "https://play2.123embed.net/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 59,
+      "name": "📺 Vidsrc",
+      "url_movie": "https://www.vidsrc.wtf/4/movie/{id}",
+      "url_tv": "https://www.vidsrc.wtf/4/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 82,
+      "name": "🎬 Viduki 3 (Multi Embeds)",
+      "url_movie": "https://www.viduki.net/3/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/3/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 83,
+      "name": "💎 Viduki 4 (Premium Embeds)",
+      "url_movie": "https://www.viduki.net/4/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/4/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 84,
+      "name": "🏰 Castle TV (Direct HLS)",
+      "is_direct": true,
+      "provider_id": "castletv",
+      "url_movie": "https://www.viduki.net/1/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/1/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 85,
+      "name": "⚡ 4KHDHub (Direct 1080p)",
+      "is_direct": true,
+      "provider_id": "4khdhub",
+      "url_movie": "https://www.viduki.net/1/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/1/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 86,
+      "name": "🪞 NetMirror OTT (Direct HLS)",
+      "is_direct": true,
+      "provider_id": "netmirror",
+      "url_movie": "https://www.viduki.net/2/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/2/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 87,
+      "name": "🍿 StreamFlix (Direct HLS)",
+      "is_direct": true,
+      "provider_id": "streamflix",
+      "url_movie": "https://anyembed.xyz/embed/tmdb-movie-{id}?theme=red&logo=false",
+      "url_tv": "https://anyembed.xyz/embed/tmdb-tv-{id}-{s}-{e}?theme=red&logo=false",
+      "is_primary": false
+    },
+    {
+      "id": 88,
+      "name": "🎬 Dahmer Movies (Direct MP4)",
+      "is_direct": true,
+      "provider_id": "dahmermovies",
+      "url_movie": "https://video.moviepire.co/embed/movie/{id}",
+      "url_tv": "https://video.moviepire.co/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 89,
+      "name": "☁️ VA Player (Direct HLS)",
+      "is_direct": true,
+      "provider_id": "vaplayer",
+      "url_movie": "https://vaplayer.ru/embed/movie/{id}?primaryColor=%2338bdf8&autoplay=1",
+      "url_tv": "https://vaplayer.ru/embed/tv/{id}/{s}/{e}?primaryColor=%2338bdf8&autoplay=1",
+      "is_primary": false
+    },
+    {
+      "id": 90,
+      "name": "🌊 PStream (Direct Multi)",
+      "is_direct": true,
+      "provider_id": "pstream",
+      "url_movie": "https://www.viduki.net/3/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/3/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 91,
+      "name": "📦 Showbox Media (Direct FebBox)",
+      "is_direct": true,
+      "provider_id": "showbox",
+      "url_movie": "https://www.viduki.net/4/movie/{id}?color=fb4c0b",
+      "url_tv": "https://www.viduki.net/4/tv/{id}/{s}/{e}?color=fb4c0b",
+      "is_primary": false
+    },
+    {
+      "id": 92,
+      "name": "🚀 Multi-Source Direct Stream (Auto 1080p)",
+      "is_direct": true,
+      "provider_id": "all",
+      "url_movie": "https://screenscape.me/embed?tmdb={id}&type=movie&lan=eng",
+      "url_tv": "https://screenscape.me/embed?tmdb={id}&type=tv&s={s}&e={e}&lan=eng",
+      "is_primary": false
+    },
+    {
+      "id": 93,
+      "name": "⚡ Cine4K Ultra (Direct HLS)",
+      "is_direct": true,
+      "provider_id": "cine4k",
+      "url_movie": "https://cine4k.mpddash.workers.dev/movie/{id}.m3u8",
+      "url_tv": "https://cine4k.mpddash.workers.dev/movie/{id}.m3u8",
+      "is_primary": false
+    },
+    {
+      "id": 94,
+      "name": "🍿 MovieBox Pro",
+      "is_direct": true,
+      "provider_id": "moviebox",
+      "url_movie": "https://moviebox.ph/spa/videoPlayPage/movies/{id}?type=/movie/detail&detailSe=1&detailEp=1&lang=en",
+      "url_tv": "https://moviebox.ph/spa/videoPlayPage/movies/{id}?type=/movie/detail&detailSe={s}&detailEp={e}&lang=en",
+      "is_primary": false
+    },
+    {
+      "id": 95,
+      "name": "🇧🇷 PlayerFlix VIP",
+      "is_direct": true,
+      "provider_id": "playerflix",
+      "url_movie": "https://playerflix.ink/movie/{id}",
+      "url_tv": "https://playerflix.ink/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 96,
+      "name": "🔱 Atlantic Athena",
+      "is_direct": true,
+      "provider_id": "atlantic",
+      "url_movie": "https://atlantic.st/embed/movie/{id}",
+      "url_tv": "https://atlantic.st/embed/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 97,
+      "name": "🇫🇷 Frembed Multi",
+      "is_direct": true,
+      "provider_id": "frembed",
+      "url_movie": "https://frembed.bar/api/film.php?id={id}",
+      "url_tv": "https://frembed.bar/api/serie.php?id={id}&s={s}&e={e}",
+      "is_primary": false
+    },
+    {
+      "id": 98,
+      "name": "🌏 PhimAPI Stream",
+      "is_direct": true,
+      "provider_id": "phimapi",
+      "url_movie": "https://phimapi.com/phim/{id}",
+      "url_tv": "https://phimapi.com/phim/{id}",
+      "is_primary": false
+    },
+    {
+      "id": 116,
+      "name": "🌙 Moonflix (Direct HLS)",
+      "is_direct": true,
+      "provider_id": "moonflix",
+      "badge": "Multi-Audio HLS",
+      "languages": [
+        "Hindi",
+        "English",
+        "Multi-Audio",
+        "Tamil",
+        "Telugu",
+        "Spanish",
+        "French"
+      ],
+      "url_movie": "https://player.moonflix.website/movie/{id}",
+      "url_tv": "https://player.moonflix.website/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 117,
+      "name": "🌐 Vidout (Direct Multi-Audio)",
+      "is_direct": true,
+      "provider_id": "vidout",
+      "badge": "Multi-Audio",
+      "languages": [
+        "Hindi",
+        "English",
+        "Multi-Audio",
+        "Tamil",
+        "Telugu",
+        "Urdu",
+        "Bengali",
+        "Spanish"
+      ],
+      "url_movie": "https://vidout.pages.dev/movie/{id}",
+      "url_tv": "https://vidout.pages.dev/tv/{id}/{s}/{e}",
+      "is_primary": false
+    },
+    {
+      "id": 118,
+      "name": "⚡ FlaxMovies (Direct MP4)",
+      "is_direct": true,
+      "provider_id": "flaxmovies",
+      "badge": "Direct MP4",
+      "languages": [
+        "English",
+        "Multi-Audio"
+      ],
+      "url_movie": "https://flaxmovies.xyz/?id={id}&type=movie",
+      "url_tv": "https://flaxmovies.xyz/?id={id}&type=tv&season={s}&episode={e}",
+      "is_primary": false
+    },
+    {
+      "id": 119,
+      "name": "🌸 Sankanime (Ultra HD Anime & Donghua)",
+      "badge": "Anime Direct",
+      "is_direct": true,
+      "provider_id": "sankanime",
+      "languages": [
+        "Japanese",
+        "Multi-Sub",
+        "English"
+      ],
+      "url_movie": "api/sankanime.php?action=embed&title={title}&s={s}&e={e}",
+      "url_tv": "api/sankanime.php?action=embed&title={title}&s={s}&e={e}",
+      "is_primary": false
+    }
+  ],
+  "live_tv_channels": [
+    {
+      "id": "willow",
+      "name": "Watch Willow Cricket 24/7 Live",
+      "icon": "fas fa-satellite-dish",
+      "embed_url": "https://stream.crichd.vip/update/willow.php",
+      "color1": "#10b981",
+      "color2": "#059669"
+    },
+    {
+      "id": "football",
+      "name": "Watch Football/Soccer Live",
+      "icon": "fas fa-futbol",
+      "embed_url": "https://stream.crichd.vip/update/ch2.php",
+      "color1": "#3b82f6",
+      "color2": "#2563eb"
+    }
+  ],
+  "premium_4k_channels": [
+    {
+      "name": "Worldcup Fifa 2026",
+      "url": "https://damitv.st/embed/?id=wc%2F2026-07-14%2Ffra-esp",
+      "is_live": true
+    },
+    {
+      "name": "Argentina vs Spain Fussball.TV UHD",
+      "url": "https://logic.icelanders.st/embed/fussballtvuhd-de",
+      "is_live": true
+    },
+    {
+      "name": "Fifa Worldcup Fussball.TV 1 UHD",
+      "url": "https://logic.icelanders.st/embed/fussballtv1uhd-de",
+      "is_live": true
+    },
+    {
+      "name": "Fifa Worldcup DSports",
+      "url": "https://logic.icelanders.st/embed/dsports-ar",
+      "is_live": true
+    },
+    {
+      "name": "Argentina vs Spain (Desktop/TV only)",
+      "url": "https://ipl-e2c.pages.dev/cignaltvhdnewchanneladded",
+      "is_live": true
+    },
+    {
+      "name": "WC Argentina vs Spain 4K (Desktop/TV only)",
+      "url": "https://embedindia.st/embed/wc/2026-07-10/esp-bel/uk",
+      "is_live": true
+    },
+    {
+      "name": "Fox",
+      "url": "https://logic.icelanders.st/embed/fox-usa"
+    },
+    {
+      "name": "Fifa Worldcup Fox 4k",
+      "url": "https://logic.icelanders.st/embed/fox4k-usa"
+    },
+    {
+      "name": "Telemundo",
+      "url": "https://logic.icelanders.st/embed/telemund0-usa",
+      "is_live": true
+    },
+    {
+      "name": "Fifa Worldcup TSN",
+      "url": "https://logic.icelanders.st/embed/tsn-4k"
+    },
+    {
+      "name": "BBC One London",
+      "url": "https://logic.icelanders.st/embed/bbcone-uk"
+    },
+    {
+      "name": "BBC iPlayer 4k",
+      "url": "https://logic.icelanders.st/embed/bbc-4k"
+    },
+    {
+      "name": "Bein Sports Max 2",
+      "url": "https://logic.icelanders.st/embed/beinsportsmax-sa"
+    },
+    {
+      "name": "Bein Sports Mena 4k",
+      "url": "https://logic.icelanders.st/embed/beinsportsuhd-sa"
+    },
+    {
+      "name": "DAZN Mundial",
+      "url": "https://logic.icelanders.st/embed/daznmundial-es"
+    },
+    {
+      "name": "TSN 1",
+      "url": "https://logic.icelanders.st/embed/tsn1-ca"
+    },
+    {
+      "name": "CazeTV",
+      "url": "https://logic.icelanders.st/embed/cazetv-br",
+      "is_live": true
+    }
+  ],
+  "quick_servers": [
+    {
+      "id": 1,
+      "label": "Server 1",
+      "server_id": 106,
+      "name": "⚡ Vidly"
+    },
+    {
+      "id": 2,
+      "label": "Server 2",
+      "server_id": 100,
+      "name": "🌊 VidRift"
+    },
+    {
+      "id": 3,
+      "label": "Server 3",
+      "server_id": 107,
+      "name": "🍿 Bingr"
+    },
+    {
+      "id": 4,
+      "label": "Server 4",
+      "server_id": 99,
+      "name": "⚡ VidSync"
+    },
+    {
+      "id": 5,
+      "label": "Server 5",
+      "server_id": 101,
+      "name": "🌊 EmbedWave"
+    },
+    {
+      "id": 6,
+      "label": "Server 6",
+      "server_id": 102,
+      "name": "⚡ VidBolt"
+    },
+    {
+      "id": 7,
+      "label": "Server 7",
+      "server_id": 103,
+      "name": "✨ Stellar"
+    },
+    {
+      "id": 8,
+      "label": "Server 8",
+      "server_id": 10,
+      "name": "🎬 VidCore"
+    },
+    {
+      "id": 9,
+      "label": "Server 9",
+      "server_id": 104,
+      "name": "🕸️ YapGrid"
+    },
+    {
+      "id": 10,
+      "label": "Server 10",
+      "server_id": 58,
+      "name": "🍿 Cinezo"
+    }
+  ]
+}
